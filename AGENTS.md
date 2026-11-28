@@ -83,6 +83,20 @@ Kemal "şu işi portfolyoya ekle" dediğinde:
 
 Kod değişikliği gerekmez; sayfalar yeni kaydı kendiliğinden gösterir. Kod değişikliği gerekiyorsa bu bir hata ya da yeni özelliktir, ayrıca konuşulur.
 
+### 5.0 "Portfolyoyu güncelle" (yeni işlerden sonra toplu güncelleme)
+
+Kemal "son projelere göre güncelle" dediğinde (özellikle yapay zekâyla yaptığı yeni işler):
+
+1. Son güncellemeden (`data/ozgecmis.json` → `guncelleme`) bu yana yapılan işleri topla: Kemal'in verdiği liste, kendi GitHub repoları (son commit tarihleri), proje hafızası. Liste belirsizse Kemal'e tek soruda sor.
+2. Her iş için öneri tablosu hazırla: proje kaydı (yeni / güncelle / arşivle), önerilen `yerlesim`, gizlilik riski, canlı link (yalnızca Kemal onaylarsa `ONAYLI_LINK`'e eklenir).
+3. Özgeçmiş etkisini ayrıca öner:
+   - Mubea deneyimindeki yazılım/yapay zekâ maddesi,
+   - Yetkinlikler → "Yapay zekâ ile geliştirme" ve "Yazılım" grupları,
+   - Profil ve slogan (yalnızca kimlik değiştiyse),
+   - Seçili projeler (vitrin): en güçlü 5–6 iş öne çıkar, eskiyen vitrin `liste`ye iner.
+4. Kemal onaylamadan metin uygulanmaz. Onaydan sonra §5 adımları + `guncelleme` tarihi + kontrol betikleri + TR/EN PDF önizleme (3 sayfa hedefi; seçili projeler son sayfada).
+5. Kalıcı kararlar (finans kimliği önde, IT'ye geçiş izlenimi yok, abartılı rakam/süs sözcüğü yok) her güncellemede korunur.
+
 ### 5.1 Özgeçmiş metnini Kemal'in kendisi düzeltmesi
 
 - `ozgecmis.html?duzenle=1` düzenleme modunu açar; giriş, özgeçmiş kartının altındaki küçük "⋯" menüsünden ("Metni düzenle"). Şifre yok: sayfa yayındaki metni değiştiremez, koruma GitHub oturumudur. Metinler yerinde düzeltilir; TR ve EN ayrı. Taslak yalnızca o tarayıcıda (localStorage `portfolyo-ozgecmis-taslak`) durur, yayındaki sayfayı değiştirmez.
